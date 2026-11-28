@@ -1,0 +1,97 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-16T14:40:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "inconsolata": {
+      "family": "Inconsolata",
+      "href": "https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap"
+    },
+    "poppins": {
+      "family": "Poppins",
+      "href": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "disclaimer",
+    "sobre",
+    "resultados",
+    "agenda",
+    "p1",
+    "p1-curl",
+    "p1-causa",
+    "p1-time",
+    "p1-validador",
+    "p10",
+    "p10-solucao",
+    "p10-mcp",
+    "p2",
+    "p2-raijin",
+    "p2-scan",
+    "p2-isola",
+    "p6",
+    "p6-solucao",
+    "p8",
+    "p8-solucao",
+    "usecase",
+    "agenda-fim",
+    "fechamento",
+    "referencias"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: título, avisos e quem fala",
+      "start": "cover"
+    },
+    "s10": {
+      "description": "Problema 04: um navegador por agente",
+      "start": "p6"
+    },
+    "s12": {
+      "description": "Problema 05: um maestro por cima de tudo",
+      "start": "p8"
+    },
+    "s14": {
+      "description": "Problema 02: o agente testa sem saber o que já funcionou",
+      "start": "p10"
+    },
+    "s15": {
+      "description": "Apêndice: código e referências",
+      "start": "referencias"
+    },
+    "s3": {
+      "description": "Os 5 problemas que eu bati",
+      "start": "agenda"
+    },
+    "s4": {
+      "description": "Problema 01: o agente jura que achou",
+      "start": "p1"
+    },
+    "s5": {
+      "description": "Problema 03: o contexto estoura",
+      "start": "p2"
+    },
+    "s8": {
+      "description": "Juntando tudo: meu setup de bug bounty",
+      "start": "usecase"
+    },
+    "s9": {
+      "description": "A agenda sem tarja e perguntas",
+      "start": "agenda-fim"
+    }
+  },
+  "title": "Vibe hacking não paga bounty: problemas reais de IA em bug bounty e como eu resolvi"
+}

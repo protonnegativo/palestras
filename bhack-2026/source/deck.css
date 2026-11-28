@@ -1,0 +1,14 @@
+section {
+  background: #000000;
+  color: #f2f2f2;
+  font-family: 'Poppins', sans-serif;
+}
+
+@keyframes revela { from { opacity: 0; } }
+.revela td:last-child { animation: revela .4s ease-out both; }
+.revela tr:nth-child(2) td:last-child { animation-delay: .15s; }
+.revela tr:nth-child(3) td:last-child { animation-delay: .25s; }
+.revela tr:nth-child(4) td:last-child { animation-delay: .35s; }
+.revela tr:nth-child(5) td:last-child { animation-delay: .45s; }
+.revela tr:nth-child(6) td:last-child { animation-delay: .55s; }
+.revela tr:nth-child(7) td:last-child { animation-delay: .65s; }
